@@ -10,7 +10,6 @@ me disciplined and motivated.
    when needed.
 3. It checks progress against `GOALS.md` and replies with a recap, streaks,
    and encouragement.
-4. It will notify you to log your day if you don't respond by 6PM.
 
 (Texting integration: Slack — I message `@Devin` in a dedicated channel from
 my phone; it starts a session, updates this repo, and replies in-thread.)
